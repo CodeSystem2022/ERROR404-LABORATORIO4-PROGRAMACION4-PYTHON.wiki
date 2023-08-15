@@ -6,7 +6,7 @@ En este repositorio el grupo ERROR-404 va a dejar los ejercicios de Python de la
 
 ## Lenguaje: 
 
-- <img width="48" height="48" src="https://img.icons8.com/color/48/python--v1.png" alt="python--v1"/> PYTHON
+<img width="48" height="48" src="https://img.icons8.com/color/48/python--v1.png" alt="python--v1"/> PYTHON
 
 ---
 
@@ -32,7 +32,7 @@ En este repositorio el grupo ERROR-404 va a dejar los ejercicios de Python de la
 
 ---
 
-## :book: Clases
+##  <img width="40" height="40" src="https://img.icons8.com/color/40/book.png" alt="book"/> Clases
 
 - Clase 1 - Lunes 14 Agosto
 
@@ -52,7 +52,7 @@ En este repositorio el grupo ERROR-404 va a dejar los ejercicios de Python de la
 
 ---
 
-## Scrum y responsable de la tarea
+##  <img width="40" height="40" src="https://img.icons8.com/external-flaticons-flat-flat-icons/40/external-scrum-agile-flaticons-flat-flat-icons-6.png" alt="external-scrum-agile-flaticons-flat-flat-icons-6"/>  Scrum y responsable de la tarea
 
 | CLASE | SCRUM | DESARROLLADOR/A |
 | ----- | ------ | -------------- |

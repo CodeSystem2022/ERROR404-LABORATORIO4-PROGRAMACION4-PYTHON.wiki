@@ -34,9 +34,9 @@ En este repositorio el grupo ERROR-404 va a dejar los ejercicios de Python de la
 
 ##  <img width="40" height="40" src="https://img.icons8.com/color/40/book.png" alt="book"/> Clases
 
-- Clase 1 - Lunes 14 Agosto
+- [Clase 1](https://github.com/CodeSystem2022/ERROR404-LABORATORIO4-PROGRAMACION4-PYTHON/tree/main/Clase_01) - Lunes 14 Agosto: Laboratorio con Pyton
 
-- Clase 2 - Lunes 28 Agosto
+- Clase 2 - Lunes 28 Agosto: Profundizando en Python con Sistemas Numéricos -> Parte 1
 
 - Clase 3 - Lunes 4 Septiembre
 
@@ -54,16 +54,16 @@ En este repositorio el grupo ERROR-404 va a dejar los ejercicios de Python de la
 
 ##  <img width="40" height="40" src="https://img.icons8.com/external-flaticons-flat-flat-icons/40/external-scrum-agile-flaticons-flat-flat-icons-6.png" alt="external-scrum-agile-flaticons-flat-flat-icons-6"/>  Scrum y responsable de la tarea
 
-| CLASE | SCRUM | DESARROLLADOR/A |
-| ----- | ------ | -------------- |
-| 1 | Ahumada, Brian | Alancay, Abel Matias |
-| 2 | Alsina, Maximiliano Gabriel | Berrini, Alejandro |
-| 3 | Calle, Sonia | Chavez, Rodrigo |
-| 4 | Costa, Maria Eugenia | Navarro, Lucas |
-| 5 | Sanguinetti Flores, Pablo | Ahumada, Brian |
-| 6 | Alancay, Abel Matias | Alsina, Maximiliano Gabriel |
-| 7 | Berrini, Alejandro | Calle, Sonia |
-| 8 | Chavez, Rodrigo | Costa, Maria Eugenia |
+| CLASE | SCRUM | DESARROLLADOR/A | FINALIZDO |
+| ----- | ------ | -------------- | --------- |
+| 1 | Ahumada, Brian | Alancay, Abel Matias | <img width="20" height="20" src="https://img.icons8.com/fluency/20/checked.png" alt="checked"/> LU 14 AUG |
+| 2 | Alsina, Maximiliano Gabriel | Berrini, Alejandro | 28 AUG |
+| 3 | Calle, Sonia | Chavez, Rodrigo | |
+| 4 | Costa, Maria Eugenia | Navarro, Lucas | |
+| 5 | Sanguinetti Flores, Pablo | Ahumada, Brian | | 
+| 6 | Alancay, Abel Matias | Alsina, Maximiliano Gabriel | |
+| 7 | Berrini, Alejandro | Calle, Sonia | |
+| 8 | Chavez, Rodrigo | Costa, Maria Eugenia | |
 
 -> [Link al Dashboard](https://github.com/orgs/CodeSystem2022/projects/1145)
 

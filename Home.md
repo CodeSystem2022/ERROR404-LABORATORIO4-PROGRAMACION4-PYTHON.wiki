@@ -36,7 +36,7 @@ En este repositorio el grupo ERROR-404 va a dejar los ejercicios de Python de la
 
 - [Clase 1](https://github.com/CodeSystem2022/ERROR404-LABORATORIO4-PROGRAMACION4-PYTHON/tree/main/Clase_01) - Lunes 14 Agosto: Laboratorio con Pyton
 
-- Clase 2 - Lunes 28 Agosto: Profundizando en Python con Sistemas Numéricos -> Parte 1
+- [Clase 2](https://github.com/CodeSystem2022/ERROR404-LABORATORIO4-PROGRAMACION4-PYTHON/tree/main/Clase_02) - Lunes 28 Agosto: Profundizando en Python con Sistemas Numéricos -> Parte 1
 
 - Clase 3 - Lunes 4 Septiembre
 

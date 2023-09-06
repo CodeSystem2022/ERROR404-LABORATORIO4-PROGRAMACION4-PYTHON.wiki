@@ -56,14 +56,14 @@ En este repositorio el grupo ERROR-404 va a dejar los ejercicios de Python de la
 
 | CLASE | SCRUM | DESARROLLADOR/A | FINALIZDO |
 | ----- | ------ | -------------- | --------- |
-| 1 | Ahumada, Brian | Alancay, Abel Matias | <img width="20" height="20" src="https://img.icons8.com/fluency/20/checked.png" alt="checked"/> LU 14 AUG |
-| 2 | Alsina, Maximiliano Gabriel | Berrini, Alejandro | <img width="20" height="20" src="https://img.icons8.com/fluency/20/checked.png" alt="checked"/> LU 28 AUG |
-| 3 | Calle, Sonia | Chavez, Rodrigo | <img width="20" height="20" src="https://img.icons8.com/fluency/20/checked.png" alt="checked"/> LU 04 SEP |
-| 4 | Costa, Maria Eugenia | Navarro, Lucas | |
-| 5 | Sanguinetti Flores, Pablo | Ahumada, Brian | | 
-| 6 | Alancay, Abel Matias | Alsina, Maximiliano Gabriel | |
-| 7 | Berrini, Alejandro | Calle, Sonia | |
-| 8 | Chavez, Rodrigo | Costa, Maria Eugenia | |
+| 1 - LU 14 AUG | Ahumada, Brian | Alancay, Abel Matias | <img width="20" height="20" src="https://img.icons8.com/fluency/20/checked.png" alt="checked"/>  |
+| 2 - LU 28 AUG | Alsina, Maximiliano Gabriel | Berrini, Alejandro | <img width="20" height="20" src="https://img.icons8.com/fluency/20/checked.png" alt="checked"/>  |
+| 3 - LU 04 SEP | Calle, Sonia | Chavez, Rodrigo | <img width="20" height="20" src="https://img.icons8.com/fluency/20/checked.png" alt="checked"/>  |
+| 4 - LU 11 SEP | Costa, Maria Eugenia | Navarro, Lucas | x |
+| 5 - LU 18 SEP | Sanguinetti Flores, Pablo | Ahumada, Brian | x | 
+| 6 - LU 25 SEP | Alancay, Abel Matias | Alsina, Maximiliano Gabriel | x |
+| 7 - LU 2 OCT | Berrini, Alejandro | Calle, Sonia | x |
+| 8 - LU 9 OCT | Chavez, Rodrigo | Costa, Maria Eugenia | x |
 
 -> [Link al Dashboard](https://github.com/orgs/CodeSystem2022/projects/1145)
 

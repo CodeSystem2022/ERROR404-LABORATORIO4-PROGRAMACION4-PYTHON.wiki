@@ -50,6 +50,12 @@ En este repositorio el grupo ERROR-404 va a dejar los ejercicios de Python de la
 
 - Clase 8 - Lunes 9 de Octubre 
 
+- 16 de Octubre feriado puente
+
+- Clase 9 - Lunes 23 de Octubre
+
+- Clase 10 - Lunes 30 de Octubre
+
 ---
 
 ##  <img width="40" height="40" src="https://img.icons8.com/external-flaticons-flat-flat-icons/40/external-scrum-agile-flaticons-flat-flat-icons-6.png" alt="external-scrum-agile-flaticons-flat-flat-icons-6"/>  Scrum y responsable de la tarea
@@ -64,6 +70,8 @@ En este repositorio el grupo ERROR-404 va a dejar los ejercicios de Python de la
 | 6 - LU 25 SEP | Alancay, Abel Matias | Alsina, Maximiliano Gabriel | x |
 | 7 - LU 2 OCT | Berrini, Alejandro | Calle, Sonia | x |
 | 8 - LU 9 OCT | Chavez, Rodrigo | Costa, Maria Eugenia | x |
+| 9 - LU 23 OCT | Navarro, Lucas | Sanguinetti Flores, Pablo | x |
+| 10 - LU 30 OCT | Ahumada, Brian | Alancay, Abel Matias | x |
 
 -> [Link al Dashboard](https://github.com/orgs/CodeSystem2022/projects/1145)
 

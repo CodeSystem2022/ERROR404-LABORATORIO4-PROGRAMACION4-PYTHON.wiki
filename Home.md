@@ -34,11 +34,11 @@ En este repositorio el grupo ERROR-404 va a dejar los ejercicios de Python de la
 
 ##  <img width="40" height="40" src="https://img.icons8.com/color/40/book.png" alt="book"/> Clases
 
-- [Clase 1](https://github.com/CodeSystem2022/ERROR404-LABORATORIO4-PROGRAMACION4-PYTHON/tree/main/Clase_01) - Lunes 14 Agosto: Laboratorio con Pyton
+- [Clase 1](https://github.com/CodeSystem2022/ERROR404-LABORATORIO4-PROGRAMACION4-PYTHON/tree/main/Clase_01) - Lunes 14 Agosto: Laboratorio con Python
 
 - [Clase 2](https://github.com/CodeSystem2022/ERROR404-LABORATORIO4-PROGRAMACION4-PYTHON/tree/main/Clase_02) - Lunes 28 Agosto: Profundizando en Python con Sistemas Numéricos -> Parte 1
 
-- Clase 3 - Lunes 4 Septiembre
+- [Clase 3](https://github.com/CodeSystem2022/ERROR404-LABORATORIO4-PROGRAMACION4-PYTHON/tree/main/Clase_03) - Lunes 4 Septiembre
 
 - Clase 4 - Lunes 11 Septiembre
 
@@ -57,8 +57,8 @@ En este repositorio el grupo ERROR-404 va a dejar los ejercicios de Python de la
 | CLASE | SCRUM | DESARROLLADOR/A | FINALIZDO |
 | ----- | ------ | -------------- | --------- |
 | 1 | Ahumada, Brian | Alancay, Abel Matias | <img width="20" height="20" src="https://img.icons8.com/fluency/20/checked.png" alt="checked"/> LU 14 AUG |
-| 2 | Alsina, Maximiliano Gabriel | Berrini, Alejandro | 28 AUG |
-| 3 | Calle, Sonia | Chavez, Rodrigo | |
+| 2 | Alsina, Maximiliano Gabriel | Berrini, Alejandro | <img width="20" height="20" src="https://img.icons8.com/fluency/20/checked.png" alt="checked"/> LU 28 AUG |
+| 3 | Calle, Sonia | Chavez, Rodrigo | <img width="20" height="20" src="https://img.icons8.com/fluency/20/checked.png" alt="checked"/> LU 04 SEP |
 | 4 | Costa, Maria Eugenia | Navarro, Lucas | |
 | 5 | Sanguinetti Flores, Pablo | Ahumada, Brian | | 
 | 6 | Alancay, Abel Matias | Alsina, Maximiliano Gabriel | |

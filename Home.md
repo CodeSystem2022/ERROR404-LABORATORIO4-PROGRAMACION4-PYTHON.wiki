@@ -60,12 +60,12 @@ En este repositorio el grupo ERROR-404 va a dejar los ejercicios de Python de la
 
 ##  <img width="40" height="40" src="https://img.icons8.com/external-flaticons-flat-flat-icons/40/external-scrum-agile-flaticons-flat-flat-icons-6.png" alt="external-scrum-agile-flaticons-flat-flat-icons-6"/>  Scrum y responsable de la tarea
 
-| CLASE | SCRUM | DESARROLLADOR/A | FINALIZDO |
+| CLASE | SCRUM | DESARROLLADOR/A | FINALIZADO |
 | ----- | ------ | -------------- | --------- |
 | 1 - LU 14 AUG | Ahumada, Brian | Alancay, Abel Matias | <img width="20" height="20" src="https://img.icons8.com/fluency/20/checked.png" alt="checked"/>  |
 | 2 - LU 28 AUG | Alsina, Maximiliano Gabriel | Berrini, Alejandro | <img width="20" height="20" src="https://img.icons8.com/fluency/20/checked.png" alt="checked"/>  |
 | 3 - LU 04 SEP | Calle, Sonia | Chavez, Rodrigo | <img width="20" height="20" src="https://img.icons8.com/fluency/20/checked.png" alt="checked"/>  |
-| 4 - LU 11 SEP | no tuvimos clase | fue examen de diseño |
+| 4 - LU 11 SEP | no tuvimos clase | fue examen de diseño |  <img width="20" height="20" src="https://img.icons8.com/fluency/20/checked.png" alt="checked"/>  |
 | 5 - LU 18 SEP | Costa, Maria Eugenia | Navarro, Lucas | <img width="20" height="20" src="https://img.icons8.com/fluency/20/checked.png" alt="checked"/> |
 | 6 - LU 25 SEP | Sanguinetti Flores, Pablo | Ahumada, Brian | x | 
 | 7 - LU 2 OCT | Alancay, Abel Matias | Alsina, Maximiliano Gabriel | x |

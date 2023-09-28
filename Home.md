@@ -40,21 +40,21 @@ En este repositorio el grupo ERROR-404 va a dejar los ejercicios de Python de la
 
 - [Clase 3](https://github.com/CodeSystem2022/ERROR404-LABORATORIO4-PROGRAMACION4-PYTHON/tree/main/Clase_03) - Lunes 4 Septiembre
 
-- Lunes 11 Septiembre -> Hacemos el cuestionario de Diseño, no hay nada de Python
+- Clase 4 - Lunes 11 Septiembre -> Hacemos el cuestionario de Diseño, no hay nada de Python
 
-- Clase 4 - Lunes 18 Septiembre
+- [Clase 5 - Lunes 18 Septiembre](https://github.com/CodeSystem2022/ERROR404-LABORATORIO4-PROGRAMACION4-PYTHON/tree/main/Clase_05) -> Profundizando en Strings
 
-- Clase 5 - Lunes 25 Septiembre
+- Clase 6 - Lunes 25 Septiembre
 
-- Clase 6 - Lunes 2 de Octubre
+- Clase 7 - Lunes 2 de Octubre
 
-- Clase 7 - Lunes 9 de Octubre 
+- Clase 8 - Lunes 9 de Octubre 
 
 - Lunes 16 de Octubre -> Feriado puente
 
-- Clase 8 - Lunes 23 de Octubre
+- Clase 9 - Lunes 23 de Octubre
 
-- Clase 9 - Lunes 30 de Octubre
+- Clase 10 - Lunes 30 de Octubre
 
 ---
 
@@ -65,12 +65,13 @@ En este repositorio el grupo ERROR-404 va a dejar los ejercicios de Python de la
 | 1 - LU 14 AUG | Ahumada, Brian | Alancay, Abel Matias | <img width="20" height="20" src="https://img.icons8.com/fluency/20/checked.png" alt="checked"/>  |
 | 2 - LU 28 AUG | Alsina, Maximiliano Gabriel | Berrini, Alejandro | <img width="20" height="20" src="https://img.icons8.com/fluency/20/checked.png" alt="checked"/>  |
 | 3 - LU 04 SEP | Calle, Sonia | Chavez, Rodrigo | <img width="20" height="20" src="https://img.icons8.com/fluency/20/checked.png" alt="checked"/>  |
-| 4 - LU 18 SEP | Costa, Maria Eugenia | Navarro, Lucas | x |
-| 5 - LU 25 SEP | Sanguinetti Flores, Pablo | Ahumada, Brian | x | 
-| 6 - LU 2 OCT | Alancay, Abel Matias | Alsina, Maximiliano Gabriel | x |
-| 7 - LU 9 OCT | Berrini, Alejandro | Calle, Sonia | x |
-| 8 - LU 23 OCT | Chavez, Rodrigo | Costa, Maria Eugenia | x |
-| 9 - LU 30 OCT | Navarro, Lucas | Sanguinetti Flores, Pablo | x |
+| 4 - LU 11 SEP | no tuvimos clase | fue examen de diseño |
+| 5 - LU 18 SEP | Costa, Maria Eugenia | Navarro, Lucas | <img width="20" height="20" src="https://img.icons8.com/fluency/20/checked.png" alt="checked"/> |
+| 6 - LU 25 SEP | Sanguinetti Flores, Pablo | Ahumada, Brian | x | 
+| 7 - LU 2 OCT | Alancay, Abel Matias | Alsina, Maximiliano Gabriel | x |
+| 8 - LU 9 OCT | Berrini, Alejandro | Calle, Sonia | x |
+| 9 - LU 23 OCT | Chavez, Rodrigo | Costa, Maria Eugenia | x |
+| 10 - LU 30 OCT | Navarro, Lucas | Sanguinetti Flores, Pablo | x |
 
 
 -> [Link al Dashboard](https://github.com/orgs/CodeSystem2022/projects/1145)

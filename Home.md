@@ -46,7 +46,7 @@ En este repositorio el grupo ERROR-404 va a dejar los ejercicios de Python de la
 
 - [Clase 6 - Lunes 25 Septiembre](https://github.com/CodeSystem2022/ERROR404-LABORATORIO4-PROGRAMACION4-PYTHON/tree/main/Clase_06/clase_1) -> Profundizando en String -> Parte 2
 
-- Clase 7 - Lunes 2 de Octubre
+- Clase 7 - Lunes 2 de Octubre -> Proyecto en Python by Virginia Castellano. no hay codigo de Python.
 
 - Clase 8 - Lunes 9 de Octubre 
 
@@ -68,7 +68,7 @@ En este repositorio el grupo ERROR-404 va a dejar los ejercicios de Python de la
 | 4 - LU 11 SEP | no tuvimos clase | fue examen de diseño |  <img width="20" height="20" src="https://img.icons8.com/fluency/20/checked.png" alt="checked"/>  |
 | 5 - LU 18 SEP | Costa, Maria Eugenia | Navarro, Lucas | <img width="20" height="20" src="https://img.icons8.com/fluency/20/checked.png" alt="checked"/> |
 | 6 - LU 25 SEP | Sanguinetti Flores, Pablo | Ahumada, Brian | <img width="20" height="20" src="https://img.icons8.com/fluency/20/checked.png" alt="checked"/>  | 
-| 7 - LU 2 OCT | Alancay, Abel Matias | Alsina, Maximiliano Gabriel | x |
+| 7 - LU 2 OCT | Alancay, Abel Matias | Alsina, Maximiliano Gabriel |  <img width="20" height="20" src="https://img.icons8.com/fluency/20/checked.png" alt="checked"/>  |
 | 8 - LU 9 OCT | Berrini, Alejandro | Calle, Sonia | x |
 | 9 - LU 23 OCT | Chavez, Rodrigo | Costa, Maria Eugenia | x |
 | 10 - LU 30 OCT | Navarro, Lucas | Sanguinetti Flores, Pablo | x |

@@ -71,8 +71,8 @@ En este repositorio el grupo ERROR-404 va a dejar los ejercicios de Python de la
 | 5 - LU 18 SEP | Costa, Maria Eugenia | Navarro, Lucas | <img width="20" height="20" src="https://img.icons8.com/fluency/20/checked.png" alt="checked"/> |
 | 6 - LU 25 SEP | Sanguinetti Flores, Pablo | Ahumada, Brian | <img width="20" height="20" src="https://img.icons8.com/fluency/20/checked.png" alt="checked"/>  | 
 | 7 - LU 2 OCT | Alancay, Abel Matias | Alsina, Maximiliano Gabriel |  <img width="20" height="20" src="https://img.icons8.com/fluency/20/checked.png" alt="checked"/>  |
-| 8 - LU 9 OCT | Berrini, Alejandro | Calle, Sonia | x |
-| 9 - LU 23 OCT | Chavez, Rodrigo | Alancay, Abel Matias | x |
+| 8 - LU 9 OCT | Berrini, Alejandro | Calle, Sonia | <img width="20" height="20" src="https://img.icons8.com/fluency/20/checked.png" alt="checked"/> |
+| 9 - LU 23 OCT | Chavez, Rodrigo | Alancay, Abel Matias | <img width="20" height="20" src="https://img.icons8.com/fluency/20/checked.png" alt="checked"/> |
 | 10 - LU 30 OCT | Navarro, Lucas | Sanguinetti Flores, Pablo | x |
 
 

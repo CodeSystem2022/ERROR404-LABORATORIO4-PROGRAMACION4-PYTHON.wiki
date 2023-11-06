@@ -52,7 +52,7 @@ En este repositorio el grupo ERROR-404 va a dejar los ejercicios de Python de la
 
 - Lunes 16 de Octubre -> Feriado puente
   
-- [Clase 9 - Lunes 23 de Octubre](https://github.com/CodeSystem2022/ERROR404-LABORATORIO4-PROGRAMACION4-PYTHON/tree/main/Clase_09)
+- [Clase 9 - Lunes 23 de Octubre](https://github.com/CodeSystem2022/ERROR404-LABORATORIO4-PROGRAMACION4-PYTHON/tree/main/Clase_09) -> Proyecto avanzado, parte 2
   
 - Clase 10 - Lunes 30 Octubre
 

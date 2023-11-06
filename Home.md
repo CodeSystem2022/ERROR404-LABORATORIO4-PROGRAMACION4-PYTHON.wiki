@@ -34,27 +34,29 @@ En este repositorio el grupo ERROR-404 va a dejar los ejercicios de Python de la
 
 ##  <img width="40" height="40" src="https://img.icons8.com/color/40/book.png" alt="book"/> Clases
 
-- [Clase 1](https://github.com/CodeSystem2022/ERROR404-LABORATORIO4-PROGRAMACION4-PYTHON/tree/main/Clase_01) - Lunes 14 Agosto: Laboratorio con Python
+- [Clase 1 - Lunes 14 Agosto](https://github.com/CodeSystem2022/ERROR404-LABORATORIO4-PROGRAMACION4-PYTHON/tree/main/Clase_01): Laboratorio con Pyton
 
-- [Clase 2](https://github.com/CodeSystem2022/ERROR404-LABORATORIO4-PROGRAMACION4-PYTHON/tree/main/Clase_02) - Lunes 28 Agosto: Profundizando en Python con Sistemas Numéricos -> Parte 1
+- [Clase 2 - Lunes 28 Agosto](https://github.com/CodeSystem2022/ERROR404-LABORATORIO4-PROGRAMACION4-PYTHON/tree/main/Clase_02): Profundizando en Python con Sistemas Numéricos -> Parte 1
 
-- [Clase 3](https://github.com/CodeSystem2022/ERROR404-LABORATORIO4-PROGRAMACION4-PYTHON/tree/main/Clase_03) - Lunes 4 Septiembre
+- [Clase 3 - Lunes 4 Septiembre](https://github.com/CodeSystem2022/ERROR404-LABORATORIO4-PROGRAMACION4-PYTHON/tree/main/Clase_03): Profundizando con Sistemas Numéricos y String-> Parte 2
 
 - Clase 4 - Lunes 11 Septiembre -> Hacemos el cuestionario de Diseño, no hay nada de Python
 
-- [Clase 5 - Lunes 18 Septiembre](https://github.com/CodeSystem2022/ERROR404-LABORATORIO4-PROGRAMACION4-PYTHON/tree/main/Clase_05) -> Profundizando en Strings
+- [Clase 5 - Lunes 18 Septiembre](https://github.com/CodeSystem2022/ERROR404-LABORATORIO4-PROGRAMACION4-PYTHON/tree/main/Clase_05) -> Profundizando en String
 
 - [Clase 6 - Lunes 25 Septiembre](https://github.com/CodeSystem2022/ERROR404-LABORATORIO4-PROGRAMACION4-PYTHON/tree/main/Clase_06/clase_1) -> Profundizando en String -> Parte 2
 
 - Clase 7 - Lunes 2 de Octubre -> Proyecto en Python by Virginia Castellano. no hay codigo de Python.
 
-- Clase 8 - Lunes 9 de Octubre 
+- Clase 8 - Lunes 9 de Octubre -> Se instalan la terminal de Linux en Windows, WSL y Docker, no hay código.
 
 - Lunes 16 de Octubre -> Feriado puente
+  
+- [Clase 9 - Lunes 23 de Octubre](https://github.com/CodeSystem2022/ERROR404-LABORATORIO4-PROGRAMACION4-PYTHON/tree/main/Clase_09)
+  
+- Clase 10 - Lunes 30 Octubre
 
-- Clase 9 - Lunes 23 de Octubre
-
-- Clase 10 - Lunes 30 de Octubre
+- Clase 11 - Lunes 6 de Noviembre 
 
 ---
 

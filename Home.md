@@ -56,7 +56,7 @@ En este repositorio el grupo ERROR-404 va a dejar los ejercicios de Python de la
   
 - [Clase 10 - Lunes 30 Octubre](https://github.com/CodeSystem2022/ERROR404-LABORATORIO4-PROGRAMACION4-PYTHON/tree/main/Clase_10) -> Proyecto avanzado parte 3
 
-- Clase 11 - Lunes 6 de Noviembre 
+- [Clase 11 - Lunes 6 de Noviembre](https://github.com/CodeSystem2022/ERROR404-LABORATORIO4-PROGRAMACION4-PYTHON/tree/main/Clase_11) -> Proyecto avanzado parte 4 
 
 ---
 
@@ -73,7 +73,7 @@ En este repositorio el grupo ERROR-404 va a dejar los ejercicios de Python de la
 | 7 - LU 2 OCT | Alancay, Abel Matias | Alsina, Maximiliano Gabriel |  <img width="20" height="20" src="https://img.icons8.com/fluency/20/checked.png" alt="checked"/>  |
 | 8 - LU 9 OCT | Berrini, Alejandro | Calle, Sonia | <img width="20" height="20" src="https://img.icons8.com/fluency/20/checked.png" alt="checked"/> |
 | 9 - LU 23 OCT | Chavez, Rodrigo | Alancay, Abel Matias | <img width="20" height="20" src="https://img.icons8.com/fluency/20/checked.png" alt="checked"/> |
-| 10 - LU 30 OCT | Navarro, Lucas | Sanguinetti Flores, Pablo | x |
+| 10 - LU 30 OCT | Costa Maria Eugenia | Alancay, Matias | <img width="20" height="20" src="https://img.icons8.com/fluency/20/checked.png" alt="checked"/> |
 
 
 -> [Link al Dashboard](https://github.com/orgs/CodeSystem2022/projects/1145)
